@@ -1,0 +1,38 @@
+[project]
+name = "rag-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "black>=25.9.0",
+    "docling>=2.58.0",
+    "fastapi>=0.119.0",
+    "gradio>=5.49.1",
+    "isort>=7.0.0",
+    "jinja2>=3.1.6",
+    "langchain>=0.1.0",
+    "langchain-chroma>=1.0.0",
+    "langchain-community>=0.4",
+    "langchain-core>=1.0.0",
+    "langchain-openai>=0.3.34",
+    "minio>=7.2.18",
+    "numpy>=2.3.4",
+    "pdf2image>=1.17.0",
+    "pydantic-settings>=2.11.0",
+    "pymupdf>=1.26.5",
+    "pypdf==6.1.1",
+    "python-multipart>=0.0.20",
+    "ruff>=0.14.1",
+    "sqlalchemy>=2.0.44",
+    "tavily>=1.1.0",
+    "uvicorn>=0.37.0",
+    "langgraph>=0.2.53",
+    "openai-agents>=0.4.2",
+    "simple-drive>=2.0.9",
+    "metapub>=0.6.4",
+    "bio>=1.8.1",
+    "google-auth-oauthlib>=1.2.3",
+    "watchdog>=6.0.0",
+    "langfuse>=3.11.2",
+]
